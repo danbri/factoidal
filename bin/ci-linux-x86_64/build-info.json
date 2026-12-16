@@ -1,8 +1,8 @@
 {
   "platform": "linux-x86_64",
   "runner_os": "Linux",
-  "timestamp_utc": "2026-12-14T21:24:04Z",
-  "source_sha": "6b3d71093c304a4f9876ceaa930e4e3952037cf1",
+  "timestamp_utc": "2026-12-16T00:57:35Z",
+  "source_sha": "e1d9faefc620a26119b4b83d6add7e6faf30bb5e",
   "fstar_version": "F* 2025.12.15",
   "ocaml_version": "The OCaml toplevel, version 4.14.1",
   "opam_switch": "fstar",
